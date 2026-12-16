@@ -44,7 +44,7 @@ Machine Learning · Generative AI · Large Language Models (LLMs)
 
 Explore my repositories to see what I'm learning and building.
 
-[GitHub Profile](https://github.com/sathwikagorantla)
+https://github.com/sathwikagorantla-arch
 
 ---
 
